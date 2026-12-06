@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+
+
+
+
+
+
+<result>
+<totalCnt>372</totalCnt>
+<pageUnit>2</pageUnit>
+<pageIndex>1</pageIndex>	
+
+<item>
+<sn>1</sn>
+<no>1</no>
+<ccmaName><![CDATA[국보]]></ccmaName>
+<ccbaMnm1><![CDATA[서울 숭례문]]></ccbaMnm1>
+<ccbaMnm2><![CDATA[서울 崇禮門]]></ccbaMnm2>
+<ccbaCtcdNm><![CDATA[서울]]></ccbaCtcdNm>
+<ccsiName><![CDATA[중구]]></ccsiName>
+<ccbaAdmin><![CDATA[국가유산청 덕수궁관리소]]></ccbaAdmin>
+<ccbaKdcd>11</ccbaKdcd>
+<ccbaCtcd>11</ccbaCtcd>
+<ccbaAsno>0000010000000</ccbaAsno>
+<ccbaCncl>N</ccbaCncl>
+<ccbaCpno>1111100010000</ccbaCpno>
+<longitude>126.975312652739</longitude>
+<latitude>37.559975221378</latitude>
+<regDt>2025-06-26 18:46:08</regDt>
+
+</item>
+
+<item>
+<sn>2</sn>
+<no>2</no>
+<ccmaName><![CDATA[국보]]></ccmaName>
+<ccbaMnm1><![CDATA[서울 원각사지 십층석탑]]></ccbaMnm1>
+<ccbaMnm2><![CDATA[서울 圓覺寺址 十層石塔]]></ccbaMnm2>
+<ccbaCtcdNm><![CDATA[서울]]></ccbaCtcdNm>
+<ccsiName><![CDATA[종로구]]></ccsiName>
+<ccbaAdmin><![CDATA[종로구]]></ccbaAdmin>
+<ccbaKdcd>11</ccbaKdcd>
+<ccbaCtcd>11</ccbaCtcd>
+<ccbaAsno>0000020000000</ccbaAsno>
+<ccbaCncl>N</ccbaCncl>
+<ccbaCpno>1111100020000</ccbaCpno>
+<longitude>126.988207994364</longitude>
+<latitude>37.5715461695449</latitude>
+<regDt>2025-09-27 00:25:02</regDt>
+
+</item>
+	
+</result>

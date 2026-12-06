@@ -1,0 +1,6 @@
+# 화면에 예외 스택트레이스를 노출하지 않는다 (NF2004). 상세 오류는 logs/app.log로.
+[client]
+showErrorDetails = false
+
+[browser]
+gatherUsageStats = false

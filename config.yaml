@@ -1,0 +1,36 @@
+llm:
+  # OpenAI 호환 모델 ID. GMS도 OpenAI 호환 ID를 쓰므로 아래 기본값이 양쪽 모두에서 통하는 경우가 많다.
+  # check_gms.py로 실제 사용 가능한 모델을 확인한 뒤 필요하면 교체한다. (Phase 0)
+  chat_model: "gpt-4o-mini"
+  embedding_model: "text-embedding-3-small"
+  temperature: 0.2
+
+chunking:
+  chunk_size: 1000        # 위키 문단 2~4개 분량
+  chunk_overlap: 200
+
+retrieval:
+  doc_top_k: 5            # 외부 문서 청크 수. 메타 1건은 항상 별도로 포함
+  search_type: "similarity"   # similarity | mmr (F2014)
+  mmr_fetch_k: 20
+  mmr_lambda: 0.5
+
+collection:
+  max_queries: 4
+  candidates_per_query: 5
+  max_docs_per_query: 2
+  request_interval_sec: 1.0
+  max_retries: 3
+
+condition_search:
+  candidate_k: 20
+
+course:
+  radius_km: 30
+  max_stops: 5
+
+paths:
+  chroma_dir: "data/chroma"
+  heritage_json: "data/heritage.json"
+  raw_dir: "data/raw"
+  cache_file: "data/cache/collected.json"

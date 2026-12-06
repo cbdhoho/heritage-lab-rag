@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>국보 해설사</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>🏛️ 국보 해설사</h1>
+    <p class="sub">국가유산청 공공데이터와 한국어 위키백과를 근거로 답하는 국보 RAG 서비스</p>
+  </header>
+
+  <main>
+    <section class="controls">
+      <label for="heritage">국보 선택</label>
+      <select id="heritage"></select>
+
+      <div class="ask-row">
+        <input id="question" type="text" placeholder="예: 석굴암은 언제, 누가 만들기 시작했나?" />
+        <button id="askBtn">질문하기</button>
+        <button id="guideBtn" class="secondary">관람 가이드</button>
+      </div>
+    </section>
+
+    <section id="status" class="status hidden"></section>
+
+    <section id="answer" class="answer hidden">
+      <h2>답변</h2>
+      <div id="answerBody"></div>
+    </section>
+
+    <section id="evidence" class="evidence hidden">
+      <h2>답변에 사용한 근거 <span id="evCount"></span></h2>
+      <ul id="evidenceList"></ul>
+    </section>
+  </main>
+
+  <footer>
+    데이터 출처 — 국가유산청 국가유산 검색 Open API, 한국어 위키백과(CC BY-SA 4.0)
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
